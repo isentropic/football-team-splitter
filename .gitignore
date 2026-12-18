@@ -30,3 +30,9 @@ dist-ssr
 seed.sql
 migrations/backfill.sql
 stats.txt
+
+# Local credentials and private Wrapped source data
+/.dev*.vars
+/.env*
+!/.env.example
+/scripts/wrapped-2026/.private/

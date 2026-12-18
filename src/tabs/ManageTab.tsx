@@ -4,18 +4,17 @@ import {
   flexRender, type ColumnDef, type SortingState,
 } from '@tanstack/react-table'
 import { z } from 'zod'
-import { Plus, Trash2, Upload, ArrowUpDown, Search, Loader2 } from 'lucide-react'
+import { Plus, Trash2, Upload, ArrowUpDown, Search, Loader2, Pencil } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import { Slider } from '@/components/ui/slider'
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { cn, overall, statColor, initials } from '@/lib/utils'
 import type { Player } from '@/lib/types'
 
 const stat = z.number().min(1).max(10)
 const schema = z.object({
-  name:       z.string().min(2, 'At least 2 characters'),
+  name:       z.string().trim().min(2, 'At least 2 characters'),
   pace:       stat,
   shooting:   stat,
   passing:    stat,
@@ -96,7 +95,7 @@ function PlayerForm({ defaultValues, onSubmit, onClose }: {
   }
 
   const updateStat = (key: keyof Omit<FormData, 'name'>, value: number) => {
-    setValues((current) => ({ ...current, [key]: value }))
+    setValues((current) => ({ ...current, [key]: normalizeRating(value) }))
   }
 
   return (
@@ -118,15 +117,17 @@ function PlayerForm({ defaultValues, onSubmit, onClose }: {
           <div key={key} className="flex flex-col gap-1.5">
             <div className="flex justify-between items-center">
               <Label className="text-xs">{label}</Label>
-              <span className={cn('text-xs font-bold', statColor(values[key]))}>{values[key]}</span>
+              <span className={cn('text-xs font-bold', statColor(values[key]))}>{formatRating(values[key])}</span>
             </div>
-            <Slider
+            <input
+              type="range"
               min={1}
               max={10}
               step={0.5}
-              value={[values[key]]}
+              value={values[key]}
               aria-label={label}
-              onValueChange={([value]) => updateStat(key, value)}
+              onChange={(event) => updateStat(key, Number(event.target.value))}
+              className="h-2 w-full cursor-pointer appearance-none rounded-full bg-slate-200 accent-emerald-500"
               disabled={submitting}
             />
           </div>
@@ -208,12 +209,22 @@ export function ManageTab({ players, onAdd, onUpdate, onDelete, onImport }: Prop
         id: 'actions',
         header: '',
         cell: ({ row }) => (
-          <button
-            className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 transition-colors"
-            onClick={(e) => { e.stopPropagation(); setDeleteId(row.original.id) }}
-          >
-            <Trash2 className="h-3 w-3" />
-          </button>
+          <div className="flex items-center justify-end gap-1">
+            <button
+              className="p-1.5 rounded-lg text-slate-400 hover:text-emerald-600 hover:bg-emerald-50 transition-colors"
+              onClick={(event) => { event.stopPropagation(); setEditor({ mode: 'edit', player: row.original }) }}
+              aria-label={`Edit ${row.original.name}`}
+            >
+              <Pencil className="h-3 w-3" />
+            </button>
+            <button
+              className="p-1.5 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-50 transition-colors"
+              onClick={(event) => { event.stopPropagation(); setDeleteId(row.original.id) }}
+              aria-label={`Delete ${row.original.name}`}
+            >
+              <Trash2 className="h-3 w-3" />
+            </button>
+          </div>
         ),
       },
     ]

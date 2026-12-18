@@ -210,6 +210,13 @@ export default function App() {
             </button>
           )}
         </div>
+        <a
+          href="/wrapped-2026/"
+          className="relative mt-3 flex items-center justify-between gap-3 rounded-xl border border-white/20 bg-white/10 px-3 py-3 text-sm text-white backdrop-blur-md transition-colors hover:bg-white/20"
+        >
+          <span className="font-semibold">Seoul Nomads Wrapped 2026</span>
+          <span className="text-xs text-lime-50/80">View your year</span>
+        </a>
       </header>
 
       <a href="/awards" className="block bg-amber-50 border-b border-amber-200 px-4 py-3 text-center text-sm font-semibold text-amber-900">🏆 Seoul Nomads Awards 2026 · Cast your vote →</a>
@@ -255,7 +262,7 @@ export default function App() {
             )}
             {activeTab === 'manage' && (
               <ManageTab
-                players={activePlayers}
+                players={players}
                 onAdd={handleAdd}
                 onUpdate={handleUpdate}
                 onDelete={handleDelete}
