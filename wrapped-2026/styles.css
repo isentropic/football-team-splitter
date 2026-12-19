@@ -302,3 +302,52 @@ body>main{flex:1;min-height:0;overflow:hidden;touch-action:pan-y}
 .story-nav #music-toggle.sound-on{color:var(--paper);border-color:#a3ab93}
 #music-toggle.sound-on .sound-muted,#music-toggle:not(.sound-on) .sound-waves{display:none}
 #wrapped-music{display:none}
+
+/* Keep the football behind the cover, ending above the name form. */
+.intro .cover-art{position:relative;z-index:0;flex:1;left:auto;top:auto;width:auto;height:auto;min-height:0;max-height:none;margin:0 -24px;opacity:.95}
+.intro .cover-art img{inset:auto auto 0 -10%;width:120%;height:auto;max-width:none;max-height:calc(100% + 48px);object-fit:contain;object-position:center bottom}
+.intro-heading{position:relative;z-index:1}
+.intro::after{z-index:1;background:linear-gradient(180deg,#13141235,transparent 34%,transparent 55%,#131412d9 88%,#131412 100%)}
+.intro-grid{z-index:2}
+.intro .search-wrap{background:linear-gradient(90deg,#131412b3,#13141220)}
+
+/* Three small illustrations give the next season its own visual rhythm. */
+#plans .season-plans article{display:grid;grid-template-columns:minmax(0,1fr) 64px;column-gap:12px}
+#plans .plan-number{grid-column:1;grid-row:1;align-self:end}
+#plans .plan-art{grid-column:2;grid-row:2;width:64px;height:54px;color:#64705a;align-self:start;margin-top:0}
+#plans .season-plans h3{grid-column:1;grid-row:2;line-height:1.15}
+#plans .season-plans p{grid-column:1/-1;margin-top:3px}
+/* Keep the two personal insights distinct on the preview and exported summary. */
+.recap-card{position:relative}
+.card-football{position:absolute;top:18px;right:18px;width:34%;height:auto;pointer-events:none}
+.recap-card .card-heading{position:relative;max-width:75%;font-size:clamp(22px,6.4vw,30px)}
+.recap-card h4.player-name,.card-body{position:relative}
+.card-insights{gap:12px;margin-top:15px}
+.card-attendance-streak{border-top:1px solid #484b42;padding-top:11px}
+.card-insights .card-attendance-streak strong{font-size:12px;letter-spacing:-.02em}
+.card-standing{border-top:1px solid #484b42;margin-top:14px;padding-top:12px;gap:5px}
+.card-standing[hidden]{display:none}
+.card-standing>span{font-size:8px;line-height:1.4}
+/* Scale the dense preview to its card width so every insight stays inside the frame. */
+.recap-card{container-type:inline-size;padding:18px}
+.recap-card .card-heading{font-size:8.4cqw;line-height:1.1}
+.recap-card h4.player-name{font-size:6.6cqw;line-height:1.2;margin:3cqw 0 4cqw;padding-bottom:3cqw}
+.recap-card .card-numbers{gap:4cqw 3cqw}
+.recap-card .card-numbers strong{font-size:9cqw;line-height:1.1}
+.recap-card .card-numbers span{font-size:2.7cqw;line-height:1.3;margin-top:1cqw}
+.recap-card .card-results{margin-top:4cqw;padding-top:2.7cqw}
+.recap-card .card-result-labels{font-size:2.7cqw}
+.recap-card .card-result-labels b{font-size:4cqw}
+.recap-card .card-result-bar{margin-top:2.4cqw}
+.recap-card .card-insights{gap:3.5cqw;margin-top:4cqw}
+.recap-card .card-insights span{font-size:2.7cqw;line-height:1.2;margin-bottom:1.3cqw}
+.recap-card .card-insights strong{font-size:4.7cqw;line-height:1.2}
+.recap-card .card-insights small{font-size:2.5cqw;line-height:1.4;margin-top:1.3cqw}
+.recap-card .card-attendance-streak{padding-top:3cqw}
+.recap-card .card-attendance-streak strong{font-size:4cqw}
+.recap-card .card-standing{margin-top:4cqw;padding-top:3.5cqw;gap:1.5cqw}
+.recap-card .card-standing strong{font-size:6.5cqw;line-height:1.2}
+.recap-card .card-standing>span{font-size:2.5cqw;line-height:1.4}
+
+/* Use spacing rather than horizontal dividers inside the personal card. */
+.recap-card h4.player-name,.recap-card .card-results,.recap-card .card-attendance-streak,.recap-card .card-standing{border:0}

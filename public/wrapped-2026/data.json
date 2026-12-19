@@ -1,16 +1,16 @@
 {
   "ready": true,
   "year": 2026,
-  "snapshot_at": "2026-12-18T14:18:32.004110+00:00",
+  "snapshot_at": "2026-12-19T08:11:32.330450+00:00",
   "first": "2026-01-10",
-  "last": "2026-12-12",
+  "last": "2026-12-19",
   "club": {
-    "sessions": 35,
-    "matches": 572,
+    "sessions": 36,
+    "matches": 590,
     "players": 64,
-    "goals": 1084,
-    "recorded_results": 632,
-    "raw_team_draws": 53,
+    "goals": 1126,
+    "recorded_results": 650,
+    "raw_team_draws": 55,
     "months": [
       {
         "month": 1,
@@ -103,9 +103,9 @@
       {
         "month": 12,
         "label": "December",
-        "sessions": 2,
+        "sessions": 3,
         "average": 15.0,
-        "players": 22,
+        "players": 25,
         "four_team_sessions": 0
       }
     ],
@@ -114,7 +114,7 @@
       "sessions": 13,
       "average": 16.9,
       "four_team_sessions": 5,
-      "other_average": 14.5,
+      "other_average": 14.6,
       "increase": 16
     }
   },
@@ -328,6 +328,12 @@
       "players": 15,
       "matches": 17,
       "teams": 3
+    },
+    {
+      "date": "2026-12-19",
+      "players": 15,
+      "matches": 18,
+      "teams": 3
     }
   ],
   "players": [
@@ -375,7 +381,8 @@
         false,
         false,
         true,
-        true
+        true,
+        false
       ],
       "first": "2026-01-10",
       "last": "2026-12-12",
@@ -517,11 +524,11 @@
       "twin": {
         "people": [
           {
-            "id": "468bf7d8-b96e-4c76-bbc6-6d7176174470",
-            "name": "Adai",
-            "sessions": 12,
-            "matches": 120,
-            "win_rate": 34
+            "id": "f69eca81-bf91-448b-b599-5e155a19ceae",
+            "name": "Dauren L.",
+            "sessions": 9,
+            "matches": 96,
+            "win_rate": 36
           }
         ]
       }
@@ -529,12 +536,12 @@
     {
       "id": "468bf7d8-b96e-4c76-bbc6-6d7176174470",
       "name": "Adai",
-      "sessions": 12,
-      "matches": 120,
-      "wins": 41,
-      "draws": 30,
-      "losses": 49,
-      "win_rate": 34,
+      "sessions": 13,
+      "matches": 131,
+      "wins": 46,
+      "draws": 31,
+      "losses": 54,
+      "win_rate": 35,
       "attendance": [
         false,
         false,
@@ -570,14 +577,16 @@
         true,
         false,
         true,
+        true,
         true
       ],
       "first": "2026-03-28",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 3,
       "winning_streak": 5,
       "peak_months": [
-        "August"
+        "August",
+        "December"
       ],
       "peak_month_sessions": 3,
       "opponent": {
@@ -587,7 +596,7 @@
             "name": "Aidyn"
           }
         ],
-        "count": 42
+        "count": 48
       },
       "friend": {
         "people": [
@@ -702,11 +711,11 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 2,
-          "matches": 14
+          "sessions": 3,
+          "matches": 25
         }
       ],
-      "peak_month_matches": 42,
+      "peak_month_matches": 67,
       "participation": {
         "active_players": 64,
         "rank": 17,
@@ -717,11 +726,11 @@
       "twin": {
         "people": [
           {
-            "id": "9c98a4f5-acad-4b15-a64e-4e7c69a5229c",
-            "name": "Abylay",
-            "sessions": 11,
-            "matches": 111,
-            "win_rate": 36
+            "id": "f06883b1-f651-4424-aeb7-b237e3dc304a",
+            "name": "Argo",
+            "sessions": 12,
+            "matches": 139,
+            "win_rate": 41
           }
         ]
       }
@@ -768,6 +777,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false
@@ -855,7 +865,12 @@
         "rate": 42,
         "people": [
           {
-            "name": "Ghayrat",
+            "name": "Baurzhan",
+            "matches": 12,
+            "wins": 5
+          },
+          {
+            "name": "Tairali",
             "matches": 12,
             "wins": 5
           },
@@ -865,12 +880,7 @@
             "wins": 5
           },
           {
-            "name": "Baurzhan",
-            "matches": 12,
-            "wins": 5
-          },
-          {
-            "name": "Tairali",
+            "name": "Ghayrat",
             "matches": 12,
             "wins": 5
           }
@@ -989,12 +999,12 @@
     {
       "id": "f73ef6b2-bd5b-41ba-bf68-228399fb5ec7",
       "name": "Aidar Sattarov",
-      "sessions": 19,
-      "matches": 202,
-      "wins": 74,
-      "draws": 44,
-      "losses": 84,
-      "win_rate": 37,
+      "sessions": 20,
+      "matches": 215,
+      "wins": 81,
+      "draws": 45,
+      "losses": 89,
+      "win_rate": 38,
       "attendance": [
         false,
         false,
@@ -1030,10 +1040,11 @@
         true,
         true,
         false,
+        true,
         true
       ],
       "first": "2026-03-28",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 6,
       "winning_streak": 4,
       "peak_months": [
@@ -1043,11 +1054,11 @@
       "opponent": {
         "people": [
           {
-            "id": "c6dda3c2-4e26-45e1-aa13-d52239924af3",
-            "name": "Baurzhan"
+            "id": "6c8a8b8e-7474-44d8-8586-d42f012bc077",
+            "name": "Dosbol"
           }
         ],
-        "count": 66
+        "count": 71
       },
       "friend": {
         "people": [
@@ -1065,12 +1076,12 @@
       "lucky": {
         "people": [
           {
-            "id": "1625f002-c6fe-4df4-9a4a-6e358ff24992",
-            "name": "Bekatan",
-            "matches": 55
+            "id": "f8c40d67-dc29-44f6-bfaf-190b86231969",
+            "name": "Aidyn",
+            "matches": 52
           }
         ],
-        "count": 24
+        "count": 26
       },
       "best_rate_partner": {
         "rate": 67,
@@ -1082,7 +1093,7 @@
           }
         ]
       },
-      "teammates": 31,
+      "teammates": 32,
       "best_session": {
         "date": "2026-06-20",
         "matches": 11,
@@ -1161,26 +1172,26 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 10
+          "sessions": 2,
+          "matches": 23
         }
       ],
       "peak_month_matches": 44,
       "participation": {
         "active_players": 64,
-        "rank": 13,
+        "rank": 12,
         "tied": false,
-        "top_percent": 20.31,
+        "top_percent": 18.75,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "7315f09b-e71e-44d8-b0bf-4727c8e5eb42",
-            "name": "Kanye",
-            "sessions": 18,
-            "matches": 197,
-            "win_rate": 32
+            "id": "459b41b1-b076-4eb9-944b-5fee07452cf5",
+            "name": "Sanzhar",
+            "sessions": 21,
+            "matches": 222,
+            "win_rate": 40
           }
         ]
       }
@@ -1188,11 +1199,11 @@
     {
       "id": "f8c40d67-dc29-44f6-bfaf-190b86231969",
       "name": "Aidyn",
-      "sessions": 29,
-      "matches": 305,
-      "wins": 131,
-      "draws": 73,
-      "losses": 101,
+      "sessions": 30,
+      "matches": 318,
+      "wins": 137,
+      "draws": 75,
+      "losses": 106,
       "win_rate": 43,
       "attendance": [
         true,
@@ -1229,10 +1240,11 @@
         true,
         false,
         true,
+        true,
         true
       ],
       "first": "2026-01-10",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 22,
       "winning_streak": 10,
       "peak_months": [
@@ -1246,7 +1258,7 @@
             "name": "Yerlen"
           }
         ],
-        "count": 107
+        "count": 114
       },
       "friend": {
         "people": [
@@ -1255,17 +1267,17 @@
             "name": "Azamatbek"
           }
         ],
-        "count": 126
+        "count": 131
       },
       "lucky": {
         "people": [
           {
             "id": "9e277110-29b2-40d0-b1e8-eae593caeda2",
             "name": "Azamatbek",
-            "matches": 126
+            "matches": 131
           }
         ],
-        "count": 52
+        "count": 53
       },
       "best_rate_partner": {
         "rate": 64,
@@ -1356,26 +1368,26 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 2,
-          "matches": 16
+          "sessions": 3,
+          "matches": 29
         }
       ],
       "peak_month_matches": 63,
       "participation": {
         "active_players": 64,
         "rank": 2,
-        "tied": true,
+        "tied": false,
         "top_percent": 3.12,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "70ba6f39-b829-4b88-bf2e-3c55311c3f0b",
-            "name": "Yerlen",
-            "sessions": 30,
-            "matches": 305,
-            "win_rate": 35
+            "id": "9801734a-0ad2-4cfd-936e-0fa726d0d37e",
+            "name": "Manas",
+            "sessions": 32,
+            "matches": 327,
+            "win_rate": 38
           }
         ]
       }
@@ -1423,6 +1435,7 @@
         false,
         false,
         true,
+        false,
         false,
         false
       ],
@@ -1474,17 +1487,17 @@
         "rate": 40,
         "people": [
           {
+            "name": "Merey",
+            "matches": 5,
+            "wins": 2
+          },
+          {
             "name": "Nurlykhan",
             "matches": 5,
             "wins": 2
           },
           {
             "name": "Manas",
-            "matches": 5,
-            "wins": 2
-          },
-          {
-            "name": "Merey",
             "matches": 5,
             "wins": 2
           }
@@ -1637,6 +1650,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-03-28",
@@ -1723,22 +1737,22 @@
         "rate": 80,
         "people": [
           {
-            "name": "Adai",
-            "matches": 5,
-            "wins": 4
-          },
-          {
-            "name": "Almas A.",
-            "matches": 5,
-            "wins": 4
-          },
-          {
             "name": "Kanye",
             "matches": 5,
             "wins": 4
           },
           {
+            "name": "Adai",
+            "matches": 5,
+            "wins": 4
+          },
+          {
             "name": "Alisheri",
+            "matches": 5,
+            "wins": 4
+          },
+          {
+            "name": "Almas A.",
             "matches": 5,
             "wins": 4
           }
@@ -1891,7 +1905,8 @@
         true,
         false,
         true,
-        true
+        true,
+        false
       ],
       "first": "2026-01-24",
       "last": "2026-12-12",
@@ -2035,9 +2050,9 @@
           {
             "id": "c6dda3c2-4e26-45e1-aa13-d52239924af3",
             "name": "Baurzhan",
-            "sessions": 24,
-            "matches": 261,
-            "win_rate": 35
+            "sessions": 25,
+            "matches": 274,
+            "win_rate": 36
           }
         ]
       }
@@ -2067,6 +2082,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -2286,6 +2302,7 @@
         false,
         true,
         false,
+        false,
         false
       ],
       "first": "2026-10-17",
@@ -2338,14 +2355,14 @@
             "wins": 4
           },
           {
-            "name": "Nurgisa",
-            "matches": 5,
-            "wins": 2
-          },
-          {
             "name": "Sanzhar Shabdarov",
             "matches": 10,
             "wins": 4
+          },
+          {
+            "name": "Nurgisa",
+            "matches": 5,
+            "wins": 2
           },
           {
             "name": "San",
@@ -2506,6 +2523,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-03-21",
@@ -2561,12 +2579,12 @@
             "wins": 4
           },
           {
-            "name": "Almas A.",
+            "name": "Alikhan",
             "matches": 5,
             "wins": 4
           },
           {
-            "name": "Alikhan",
+            "name": "Almas A.",
             "matches": 5,
             "wins": 4
           }
@@ -2658,9 +2676,9 @@
       "peak_month_matches": 22,
       "participation": {
         "active_players": 64,
-        "rank": 31,
+        "rank": 32,
         "tied": true,
-        "top_percent": 48.44,
+        "top_percent": 50.0,
         "show_story": true
       },
       "twin": {
@@ -2678,12 +2696,12 @@
     {
       "id": "2f9409dd-5a59-4811-9992-f1328e5d0ee1",
       "name": "Almas A.",
-      "sessions": 17,
-      "matches": 177,
-      "wins": 73,
-      "draws": 35,
-      "losses": 69,
-      "win_rate": 41,
+      "sessions": 18,
+      "matches": 191,
+      "wins": 81,
+      "draws": 36,
+      "losses": 74,
+      "win_rate": 42,
       "attendance": [
         false,
         true,
@@ -2719,10 +2737,11 @@
         false,
         false,
         false,
+        true,
         true
       ],
       "first": "2026-01-17",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 8,
       "winning_streak": 4,
       "peak_months": [
@@ -2736,7 +2755,7 @@
             "name": "Manas"
           }
         ],
-        "count": 62
+        "count": 66
       },
       "friend": {
         "people": [
@@ -2745,17 +2764,17 @@
             "name": "Baurzhan"
           }
         ],
-        "count": 84
+        "count": 92
       },
       "lucky": {
         "people": [
           {
             "id": "c6dda3c2-4e26-45e1-aa13-d52239924af3",
             "name": "Baurzhan",
-            "matches": 84
+            "matches": 92
           }
         ],
-        "count": 33
+        "count": 38
       },
       "best_rate_partner": {
         "rate": 80,
@@ -2774,12 +2793,12 @@
       },
       "teammates": 33,
       "best_session": {
-        "date": "2026-05-30",
-        "matches": 12,
-        "wins": 7,
-        "draws": 2,
-        "losses": 3,
-        "win_rate": 58
+        "date": "2026-12-19",
+        "matches": 14,
+        "wins": 8,
+        "draws": 1,
+        "losses": 5,
+        "win_rate": 57
       },
       "months": [
         {
@@ -2851,8 +2870,8 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 10
+          "sessions": 2,
+          "matches": 24
         }
       ],
       "peak_month_matches": 45,
@@ -2866,11 +2885,11 @@
       "twin": {
         "people": [
           {
-            "id": "f73ef6b2-bd5b-41ba-bf68-228399fb5ec7",
-            "name": "Aidar Sattarov",
-            "sessions": 19,
-            "matches": 202,
-            "win_rate": 37
+            "id": "7315f09b-e71e-44d8-b0bf-4727c8e5eb42",
+            "name": "Kanye",
+            "sessions": 18,
+            "matches": 197,
+            "win_rate": 32
           }
         ]
       }
@@ -2886,6 +2905,7 @@
       "win_rate": 30,
       "attendance": [
         true,
+        false,
         false,
         false,
         false,
@@ -3020,7 +3040,7 @@
         "rate": 30,
         "people": [
           {
-            "name": "Azamatbek",
+            "name": "Murat",
             "matches": 10,
             "wins": 3
           },
@@ -3030,12 +3050,12 @@
             "wins": 3
           },
           {
-            "name": "Murat",
+            "name": "Aidyn",
             "matches": 10,
             "wins": 3
           },
           {
-            "name": "Aidyn",
+            "name": "Azamatbek",
             "matches": 10,
             "wins": 3
           }
@@ -3188,7 +3208,8 @@
         false,
         true,
         false,
-        true
+        true,
+        false
       ],
       "first": "2026-11-28",
       "last": "2026-12-12",
@@ -3258,17 +3279,17 @@
         "rate": 54,
         "people": [
           {
-            "name": "Abylay",
-            "matches": 13,
-            "wins": 7
-          },
-          {
             "name": "Sanzhar",
             "matches": 13,
             "wins": 7
           },
           {
             "name": "Merey",
+            "matches": 13,
+            "wins": 7
+          },
+          {
+            "name": "Abylay",
             "matches": 13,
             "wins": 7
           },
@@ -3421,6 +3442,7 @@
         true,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -3624,6 +3646,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-01-10",
@@ -3777,9 +3800,9 @@
           {
             "id": "468bf7d8-b96e-4c76-bbc6-6d7176174470",
             "name": "Adai",
-            "sessions": 12,
-            "matches": 120,
-            "win_rate": 34
+            "sessions": 13,
+            "matches": 131,
+            "win_rate": 35
           }
         ]
       }
@@ -3787,12 +3810,12 @@
     {
       "id": "8acc172c-7c34-4dad-b7fe-f8e7d49f36a4",
       "name": "Askar",
-      "sessions": 5,
-      "matches": 63,
-      "wins": 27,
-      "draws": 13,
-      "losses": 23,
-      "win_rate": 43,
+      "sessions": 6,
+      "matches": 74,
+      "wins": 31,
+      "draws": 15,
+      "losses": 28,
+      "win_rate": 42,
       "attendance": [
         false,
         false,
@@ -3828,10 +3851,11 @@
         false,
         false,
         false,
-        false
+        false,
+        true
       ],
       "first": "2026-06-13",
-      "last": "2026-09-05",
+      "last": "2026-12-19",
       "attendance_streak": 4,
       "winning_streak": 5,
       "peak_months": [
@@ -3845,26 +3869,39 @@
             "name": "Yerlen"
           }
         ],
-        "count": 25
+        "count": 30
       },
       "friend": {
         "people": [
           {
-            "id": "f06883b1-f651-4424-aeb7-b237e3dc304a",
-            "name": "Argo"
+            "id": "f8c40d67-dc29-44f6-bfaf-190b86231969",
+            "name": "Aidyn"
+          },
+          {
+            "id": "9801734a-0ad2-4cfd-936e-0fa726d0d37e",
+            "name": "Manas"
+          },
+          {
+            "id": "53a7039f-6855-4ad4-a04e-05c93160088a",
+            "name": "Zakirbek"
           }
         ],
-        "count": 26
+        "count": 29
       },
       "lucky": {
         "people": [
           {
             "id": "f8c40d67-dc29-44f6-bfaf-190b86231969",
             "name": "Aidyn",
-            "matches": 24
+            "matches": 29
+          },
+          {
+            "id": "53a7039f-6855-4ad4-a04e-05c93160088a",
+            "name": "Zakirbek",
+            "matches": 29
           }
         ],
-        "count": 13
+        "count": 14
       },
       "best_rate_partner": {
         "rate": 60,
@@ -3876,7 +3913,7 @@
           }
         ]
       },
-      "teammates": 20,
+      "teammates": 21,
       "best_session": {
         "date": "2026-08-22",
         "matches": 17,
@@ -3955,26 +3992,26 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 0,
-          "matches": 0
+          "sessions": 1,
+          "matches": 11
         }
       ],
       "peak_month_matches": 44,
       "participation": {
         "active_players": 64,
-        "rank": 26,
-        "tied": false,
-        "top_percent": 40.62,
+        "rank": 24,
+        "tied": true,
+        "top_percent": 37.5,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "9e9a914e-a601-4171-8cc1-04daa744a10c",
-            "name": "Batyrbek",
-            "sessions": 5,
-            "matches": 60,
-            "win_rate": 40
+            "id": "04bc6c51-4cd5-4684-b60b-f884af6cae24",
+            "name": "Murat",
+            "sessions": 6,
+            "matches": 64,
+            "win_rate": 42
           }
         ]
       }
@@ -4022,6 +4059,7 @@
         false,
         false,
         true,
+        false,
         false,
         false
       ],
@@ -4165,10 +4203,10 @@
       "twin": {
         "people": [
           {
-            "id": "9e9a914e-a601-4171-8cc1-04daa744a10c",
-            "name": "Batyrbek",
-            "sessions": 5,
-            "matches": 60,
+            "id": "90f945c6-e562-4ce7-80b9-8b4846040efd",
+            "name": "Jahongir",
+            "sessions": 4,
+            "matches": 42,
             "win_rate": 40
           }
         ]
@@ -4177,12 +4215,12 @@
     {
       "id": "9e277110-29b2-40d0-b1e8-eae593caeda2",
       "name": "Azamatbek",
-      "sessions": 26,
-      "matches": 272,
-      "wins": 105,
-      "draws": 61,
-      "losses": 106,
-      "win_rate": 39,
+      "sessions": 27,
+      "matches": 283,
+      "wins": 108,
+      "draws": 63,
+      "losses": 112,
+      "win_rate": 38,
       "attendance": [
         true,
         false,
@@ -4218,10 +4256,11 @@
         true,
         false,
         false,
+        true,
         true
       ],
       "first": "2026-01-10",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 8,
       "winning_streak": 5,
       "peak_months": [
@@ -4235,7 +4274,7 @@
             "name": "Yerlen"
           }
         ],
-        "count": 87
+        "count": 90
       },
       "friend": {
         "people": [
@@ -4244,17 +4283,17 @@
             "name": "Aidyn"
           }
         ],
-        "count": 126
+        "count": 131
       },
       "lucky": {
         "people": [
           {
             "id": "f8c40d67-dc29-44f6-bfaf-190b86231969",
             "name": "Aidyn",
-            "matches": 126
+            "matches": 131
           }
         ],
-        "count": 52
+        "count": 53
       },
       "best_rate_partner": {
         "rate": 57,
@@ -4345,8 +4384,8 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 11
+          "sessions": 2,
+          "matches": 22
         }
       ],
       "peak_month_matches": 65,
@@ -4362,8 +4401,8 @@
           {
             "id": "6c8a8b8e-7474-44d8-8586-d42f012bc077",
             "name": "Dosbol",
-            "sessions": 26,
-            "matches": 268,
+            "sessions": 27,
+            "matches": 280,
             "win_rate": 36
           }
         ]
@@ -4391,6 +4430,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -4469,12 +4509,12 @@
         "rate": 42,
         "people": [
           {
-            "name": "Murat",
+            "name": "Argo",
             "matches": 12,
             "wins": 5
           },
           {
-            "name": "Argo",
+            "name": "Murat",
             "matches": 12,
             "wins": 5
           },
@@ -4571,19 +4611,19 @@
       "peak_month_matches": 23,
       "participation": {
         "active_players": 64,
-        "rank": 31,
+        "rank": 32,
         "tied": true,
-        "top_percent": 48.44,
+        "top_percent": 50.0,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "026635da-6f9c-47c8-a2e9-6b74d2afa7ea",
-            "name": "Yelnur",
-            "sessions": 4,
-            "matches": 41,
-            "win_rate": 22
+            "id": "b875fea0-83ec-4fa0-94e1-6afee8c182c9",
+            "name": "Ilias",
+            "sessions": 3,
+            "matches": 34,
+            "win_rate": 26
           }
         ]
       }
@@ -4602,6 +4642,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -4713,22 +4754,22 @@
         "rate": 45,
         "people": [
           {
-            "name": "Muhammadjon",
-            "matches": 11,
-            "wins": 5
-          },
-          {
-            "name": "Zhamin",
-            "matches": 11,
-            "wins": 5
-          },
-          {
             "name": "Sanzhar",
             "matches": 11,
             "wins": 5
           },
           {
             "name": "Zakirbek",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Muhammadjon",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Zhamin",
             "matches": 11,
             "wins": 5
           }
@@ -4840,12 +4881,12 @@
     {
       "id": "9e9a914e-a601-4171-8cc1-04daa744a10c",
       "name": "Batyrbek",
-      "sessions": 5,
-      "matches": 60,
-      "wins": 24,
-      "draws": 17,
-      "losses": 19,
-      "win_rate": 40,
+      "sessions": 6,
+      "matches": 71,
+      "wins": 28,
+      "draws": 18,
+      "losses": 25,
+      "win_rate": 39,
       "attendance": [
         false,
         false,
@@ -4881,10 +4922,11 @@
         false,
         false,
         true,
-        false
+        false,
+        true
       ],
       "first": "2026-06-06",
-      "last": "2026-12-05",
+      "last": "2026-12-19",
       "attendance_streak": 3,
       "winning_streak": 5,
       "peak_months": [
@@ -4894,11 +4936,15 @@
       "opponent": {
         "people": [
           {
-            "id": "459b41b1-b076-4eb9-944b-5fee07452cf5",
-            "name": "Sanzhar"
+            "id": "c6dda3c2-4e26-45e1-aa13-d52239924af3",
+            "name": "Baurzhan"
+          },
+          {
+            "id": "9801734a-0ad2-4cfd-936e-0fa726d0d37e",
+            "name": "Manas"
           }
         ],
-        "count": 21
+        "count": 23
       },
       "friend": {
         "people": [
@@ -4934,7 +4980,7 @@
           }
         ]
       },
-      "teammates": 19,
+      "teammates": 23,
       "best_session": {
         "date": "2026-08-22",
         "matches": 19,
@@ -5013,16 +5059,16 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 5
+          "sessions": 2,
+          "matches": 16
         }
       ],
       "peak_month_matches": 44,
       "participation": {
         "active_players": 64,
-        "rank": 27,
+        "rank": 26,
         "tied": false,
-        "top_percent": 42.19,
+        "top_percent": 40.62,
         "show_story": true
       },
       "twin": {
@@ -5030,9 +5076,9 @@
           {
             "id": "8acc172c-7c34-4dad-b7fe-f8e7d49f36a4",
             "name": "Askar",
-            "sessions": 5,
-            "matches": 63,
-            "win_rate": 43
+            "sessions": 6,
+            "matches": 74,
+            "win_rate": 42
           }
         ]
       }
@@ -5040,12 +5086,12 @@
     {
       "id": "c6dda3c2-4e26-45e1-aa13-d52239924af3",
       "name": "Baurzhan",
-      "sessions": 24,
-      "matches": 261,
-      "wins": 92,
-      "draws": 63,
-      "losses": 106,
-      "win_rate": 35,
+      "sessions": 25,
+      "matches": 274,
+      "wins": 98,
+      "draws": 65,
+      "losses": 111,
+      "win_rate": 36,
       "attendance": [
         false,
         true,
@@ -5081,10 +5127,11 @@
         true,
         false,
         true,
-        false
+        false,
+        true
       ],
       "first": "2026-01-17",
-      "last": "2026-12-05",
+      "last": "2026-12-19",
       "attendance_streak": 12,
       "winning_streak": 4,
       "peak_months": [
@@ -5210,8 +5257,8 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 4
+          "sessions": 2,
+          "matches": 17
         }
       ],
       "peak_month_matches": 144,
@@ -5225,11 +5272,11 @@
       "twin": {
         "people": [
           {
-            "id": "49f40442-9874-4a3f-9007-82847f6e3e64",
-            "name": "Alisher K.",
-            "sessions": 25,
-            "matches": 253,
-            "win_rate": 38
+            "id": "6c8a8b8e-7474-44d8-8586-d42f012bc077",
+            "name": "Dosbol",
+            "sessions": 27,
+            "matches": 280,
+            "win_rate": 36
           }
         ]
       }
@@ -5267,6 +5314,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -5320,12 +5368,12 @@
         "rate": 71,
         "people": [
           {
-            "name": "Dosbol",
+            "name": "Argo",
             "matches": 7,
             "wins": 5
           },
           {
-            "name": "Argo",
+            "name": "Dosbol",
             "matches": 7,
             "wins": 5
           },
@@ -5430,10 +5478,10 @@
       "twin": {
         "people": [
           {
-            "id": "8acc172c-7c34-4dad-b7fe-f8e7d49f36a4",
-            "name": "Askar",
+            "id": "76447bb1-aab2-4c6a-9f47-e665b08cb060",
+            "name": "Muhammadjon",
             "sessions": 5,
-            "matches": 63,
+            "matches": 49,
             "win_rate": 43
           }
         ]
@@ -5442,12 +5490,12 @@
     {
       "id": "1625f002-c6fe-4df4-9a4a-6e358ff24992",
       "name": "Bekatan",
-      "sessions": 23,
-      "matches": 227,
-      "wins": 104,
-      "draws": 50,
-      "losses": 73,
-      "win_rate": 46,
+      "sessions": 24,
+      "matches": 238,
+      "wins": 107,
+      "draws": 52,
+      "losses": 79,
+      "win_rate": 45,
       "attendance": [
         false,
         false,
@@ -5483,18 +5531,20 @@
         true,
         true,
         true,
+        true,
         true
       ],
       "first": "2026-03-21",
-      "last": "2026-12-12",
-      "attendance_streak": 10,
+      "last": "2026-12-19",
+      "attendance_streak": 11,
       "winning_streak": 5,
       "peak_months": [
         "April",
         "May",
         "August",
         "October",
-        "November"
+        "November",
+        "December"
       ],
       "peak_month_sessions": 3,
       "opponent": {
@@ -5504,7 +5554,7 @@
             "name": "Zakirbek"
           }
         ],
-        "count": 79
+        "count": 84
       },
       "friend": {
         "people": [
@@ -5535,7 +5585,7 @@
           }
         ]
       },
-      "teammates": 38,
+      "teammates": 39,
       "best_session": {
         "date": "2026-08-15",
         "matches": 17,
@@ -5614,11 +5664,11 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 2,
-          "matches": 15
+          "sessions": 3,
+          "matches": 26
         }
       ],
-      "peak_month_matches": 147,
+      "peak_month_matches": 173,
       "participation": {
         "active_players": 64,
         "rank": 9,
@@ -5631,8 +5681,8 @@
           {
             "id": "4b228d3e-f4fe-4c0a-8a7e-9147d8fe2193",
             "name": "Tairali",
-            "sessions": 22,
-            "matches": 220,
+            "sessions": 23,
+            "matches": 233,
             "win_rate": 40
           }
         ]
@@ -5681,6 +5731,7 @@
         false,
         false,
         true,
+        false,
         false,
         false
       ],
@@ -5758,22 +5809,22 @@
         "rate": 50,
         "people": [
           {
-            "name": "Nurlykhan",
-            "matches": 8,
-            "wins": 4
-          },
-          {
             "name": "Sanzhar",
             "matches": 8,
             "wins": 4
           },
           {
-            "name": "Bekatan",
+            "name": "Nurlykhan",
             "matches": 8,
             "wins": 4
           },
           {
             "name": "Tairali",
+            "matches": 8,
+            "wins": 4
+          },
+          {
+            "name": "Bekatan",
             "matches": 8,
             "wins": 4
           }
@@ -5923,6 +5974,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -6080,11 +6132,11 @@
     {
       "id": "6c8a8b8e-7474-44d8-8586-d42f012bc077",
       "name": "Dosbol",
-      "sessions": 26,
-      "matches": 268,
-      "wins": 97,
-      "draws": 58,
-      "losses": 113,
+      "sessions": 27,
+      "matches": 280,
+      "wins": 102,
+      "draws": 59,
+      "losses": 119,
       "win_rate": 36,
       "attendance": [
         false,
@@ -6121,10 +6173,11 @@
         true,
         true,
         true,
+        true,
         true
       ],
       "first": "2026-01-24",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 10,
       "winning_streak": 5,
       "peak_months": [
@@ -6138,7 +6191,7 @@
             "name": "Aidyn"
           }
         ],
-        "count": 86
+        "count": 93
       },
       "friend": {
         "people": [
@@ -6147,7 +6200,7 @@
             "name": "Manas"
           }
         ],
-        "count": 77
+        "count": 83
       },
       "lucky": {
         "people": [
@@ -6248,8 +6301,8 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 2,
-          "matches": 15
+          "sessions": 3,
+          "matches": 27
         }
       ],
       "peak_month_matches": 67,
@@ -6265,9 +6318,9 @@
           {
             "id": "9e277110-29b2-40d0-b1e8-eae593caeda2",
             "name": "Azamatbek",
-            "sessions": 26,
-            "matches": 272,
-            "win_rate": 39
+            "sessions": 27,
+            "matches": 283,
+            "win_rate": 38
           }
         ]
       }
@@ -6314,6 +6367,7 @@
         false,
         true,
         true,
+        false,
         false,
         false,
         false
@@ -6514,6 +6568,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-10-31",
@@ -6599,7 +6654,7 @@
         "rate": 64,
         "people": [
           {
-            "name": "Bekatan",
+            "name": "Manas",
             "matches": 11,
             "wins": 7
           },
@@ -6614,7 +6669,7 @@
             "wins": 7
           },
           {
-            "name": "Manas",
+            "name": "Bekatan",
             "matches": 11,
             "wins": 7
           }
@@ -6755,6 +6810,7 @@
         false,
         true,
         true,
+        false,
         false,
         false,
         false,
@@ -6967,6 +7023,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-06-06",
@@ -7118,11 +7175,11 @@
       "twin": {
         "people": [
           {
-            "id": "c035b8f1-1645-4427-87c3-64aba43d6eab",
-            "name": "Temirlan D.",
-            "sessions": 8,
-            "matches": 80,
-            "win_rate": 41
+            "id": "9e9a914e-a601-4171-8cc1-04daa744a10c",
+            "name": "Batyrbek",
+            "sessions": 6,
+            "matches": 71,
+            "win_rate": 39
           }
         ]
       }
@@ -7164,6 +7221,7 @@
         true,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -7222,12 +7280,7 @@
         "rate": 54,
         "people": [
           {
-            "name": "Azamatbek",
-            "matches": 13,
-            "wins": 7
-          },
-          {
-            "name": "Yerzhan",
+            "name": "Yihalem",
             "matches": 13,
             "wins": 7
           },
@@ -7237,7 +7290,12 @@
             "wins": 7
           },
           {
-            "name": "Yihalem",
+            "name": "Yerzhan",
+            "matches": 13,
+            "wins": 7
+          },
+          {
+            "name": "Azamatbek",
             "matches": 13,
             "wins": 7
           }
@@ -7329,9 +7387,9 @@
       "peak_month_matches": 21,
       "participation": {
         "active_players": 64,
-        "rank": 31,
+        "rank": 32,
         "tied": true,
-        "top_percent": 48.44,
+        "top_percent": 50.0,
         "show_story": true
       },
       "twin": {
@@ -7383,6 +7441,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -7475,7 +7534,12 @@
         "rate": 30,
         "people": [
           {
-            "name": "Almas A.",
+            "name": "Aidar Sattarov",
+            "matches": 10,
+            "wins": 3
+          },
+          {
+            "name": "Yerlen",
             "matches": 10,
             "wins": 3
           },
@@ -7485,12 +7549,7 @@
             "wins": 3
           },
           {
-            "name": "Aidar Sattarov",
-            "matches": 10,
-            "wins": 3
-          },
-          {
-            "name": "Yerlen",
+            "name": "Almas A.",
             "matches": 10,
             "wins": 3
           }
@@ -7643,6 +7702,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-01-17",
@@ -7717,22 +7777,22 @@
         "rate": 45,
         "people": [
           {
-            "name": "Aidyn",
-            "matches": 11,
-            "wins": 5
-          },
-          {
-            "name": "Almas A.",
-            "matches": 11,
-            "wins": 5
-          },
-          {
             "name": "Sanzhar",
             "matches": 11,
             "wins": 5
           },
           {
             "name": "Kanye",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Aidyn",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Almas A.",
             "matches": 11,
             "wins": 5
           }
@@ -7885,6 +7945,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-01-10",
@@ -8027,11 +8088,11 @@
       "twin": {
         "people": [
           {
-            "id": "f73ef6b2-bd5b-41ba-bf68-228399fb5ec7",
-            "name": "Aidar Sattarov",
-            "sessions": 19,
-            "matches": 202,
-            "win_rate": 37
+            "id": "2f9409dd-5a59-4811-9992-f1328e5d0ee1",
+            "name": "Almas A.",
+            "sessions": 18,
+            "matches": 191,
+            "win_rate": 42
           }
         ]
       }
@@ -8039,12 +8100,12 @@
     {
       "id": "9801734a-0ad2-4cfd-936e-0fa726d0d37e",
       "name": "Manas",
-      "sessions": 31,
-      "matches": 315,
-      "wins": 117,
-      "draws": 69,
-      "losses": 129,
-      "win_rate": 37,
+      "sessions": 32,
+      "matches": 327,
+      "wins": 123,
+      "draws": 70,
+      "losses": 134,
+      "win_rate": 38,
       "attendance": [
         true,
         true,
@@ -8080,10 +8141,11 @@
         true,
         true,
         true,
-        false
+        false,
+        true
       ],
       "first": "2026-01-10",
-      "last": "2026-12-05",
+      "last": "2026-12-19",
       "attendance_streak": 15,
       "winning_streak": 6,
       "peak_months": [
@@ -8099,16 +8161,16 @@
             "name": "Aidyn"
           }
         ],
-        "count": 98
+        "count": 105
       },
       "friend": {
         "people": [
           {
-            "id": "9e277110-29b2-40d0-b1e8-eae593caeda2",
-            "name": "Azamatbek"
+            "id": "6c8a8b8e-7474-44d8-8586-d42f012bc077",
+            "name": "Dosbol"
           }
         ],
-        "count": 78
+        "count": 83
       },
       "lucky": {
         "people": [
@@ -8209,8 +8271,8 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 5
+          "sessions": 2,
+          "matches": 17
         }
       ],
       "peak_month_matches": 141,
@@ -8226,8 +8288,8 @@
           {
             "id": "70ba6f39-b829-4b88-bf2e-3c55311c3f0b",
             "name": "Yerlen",
-            "sessions": 30,
-            "matches": 305,
+            "sessions": 31,
+            "matches": 317,
             "win_rate": 35
           }
         ]
@@ -8277,7 +8339,8 @@
         false,
         true,
         false,
-        true
+        true,
+        false
       ],
       "first": "2026-10-17",
       "last": "2026-12-12",
@@ -8440,9 +8503,9 @@
       "peak_month_matches": 19,
       "participation": {
         "active_players": 64,
-        "rank": 31,
+        "rank": 32,
         "tied": true,
-        "top_percent": 48.44,
+        "top_percent": 50.0,
         "show_story": true
       },
       "twin": {
@@ -8491,6 +8554,7 @@
         true,
         true,
         true,
+        false,
         false,
         false,
         false,
@@ -8635,9 +8699,9 @@
       "peak_month_matches": 38,
       "participation": {
         "active_players": 64,
-        "rank": 30,
+        "rank": 31,
         "tied": false,
-        "top_percent": 46.88,
+        "top_percent": 48.44,
         "show_story": true
       },
       "twin": {
@@ -8696,7 +8760,8 @@
         false,
         false,
         false,
-        true
+        true,
+        false
       ],
       "first": "2026-01-10",
       "last": "2026-12-12",
@@ -8738,22 +8803,22 @@
         "rate": 54,
         "people": [
           {
-            "name": "Abylay",
-            "matches": 13,
-            "wins": 7
-          },
-          {
             "name": "Sanzhar",
             "matches": 13,
             "wins": 7
           },
           {
-            "name": "Amirkhan",
+            "name": "Merey",
             "matches": 13,
             "wins": 7
           },
           {
-            "name": "Merey",
+            "name": "Abylay",
+            "matches": 13,
+            "wins": 7
+          },
+          {
+            "name": "Amirkhan",
             "matches": 13,
             "wins": 7
           }
@@ -8845,9 +8910,9 @@
       "peak_month_matches": 22,
       "participation": {
         "active_players": 64,
-        "rank": 25,
+        "rank": 27,
         "tied": false,
-        "top_percent": 39.06,
+        "top_percent": 42.19,
         "show_story": true
       },
       "twin": {
@@ -8855,9 +8920,9 @@
           {
             "id": "8acc172c-7c34-4dad-b7fe-f8e7d49f36a4",
             "name": "Askar",
-            "sessions": 5,
-            "matches": 63,
-            "win_rate": 43
+            "sessions": 6,
+            "matches": 74,
+            "win_rate": 42
           }
         ]
       }
@@ -8901,6 +8966,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -8976,22 +9042,22 @@
         "rate": 36,
         "people": [
           {
-            "name": "Alisher S.",
-            "matches": 11,
-            "wins": 4
-          },
-          {
-            "name": "Almas A.",
-            "matches": 11,
-            "wins": 4
-          },
-          {
             "name": "Baurzhan",
             "matches": 11,
             "wins": 4
           },
           {
             "name": "Kanye",
+            "matches": 11,
+            "wins": 4
+          },
+          {
+            "name": "Alisher S.",
+            "matches": 11,
+            "wins": 4
+          },
+          {
+            "name": "Almas A.",
             "matches": 11,
             "wins": 4
           }
@@ -9139,6 +9205,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -9372,6 +9439,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-10-24",
@@ -9595,6 +9663,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -9827,6 +9896,7 @@
         false,
         true,
         true,
+        false,
         false
       ],
       "first": "2026-11-28",
@@ -10037,6 +10107,7 @@
         false,
         true,
         true,
+        false,
         false
       ],
       "first": "2026-10-17",
@@ -10234,6 +10305,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-08-29",
@@ -10307,22 +10379,22 @@
         "rate": 17,
         "people": [
           {
-            "name": "Dosbol",
-            "matches": 6,
-            "wins": 1
-          },
-          {
-            "name": "Baurzhan",
-            "matches": 6,
-            "wins": 1
-          },
-          {
             "name": "Aidar Sattarov",
             "matches": 6,
             "wins": 1
           },
           {
             "name": "Yerlen",
+            "matches": 6,
+            "wins": 1
+          },
+          {
+            "name": "Dosbol",
+            "matches": 6,
+            "wins": 1
+          },
+          {
+            "name": "Baurzhan",
             "matches": 6,
             "wins": 1
           }
@@ -10475,6 +10547,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-06-27",
@@ -10560,7 +10633,12 @@
         "rate": 22,
         "people": [
           {
-            "name": "Kairat",
+            "name": "Asmir",
+            "matches": 9,
+            "wins": 2
+          },
+          {
+            "name": "Murat",
             "matches": 9,
             "wins": 2
           },
@@ -10570,12 +10648,7 @@
             "wins": 2
           },
           {
-            "name": "Asmir",
-            "matches": 9,
-            "wins": 2
-          },
-          {
-            "name": "Murat",
+            "name": "Kairat",
             "matches": 9,
             "wins": 2
           }
@@ -10728,6 +10801,7 @@
         false,
         true,
         true,
+        false,
         false
       ],
       "first": "2026-04-04",
@@ -10863,18 +10937,18 @@
       "peak_month_matches": 85,
       "participation": {
         "active_players": 64,
-        "rank": 12,
+        "rank": 13,
         "tied": false,
-        "top_percent": 18.75,
+        "top_percent": 20.31,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "4b228d3e-f4fe-4c0a-8a7e-9147d8fe2193",
-            "name": "Tairali",
-            "sessions": 22,
-            "matches": 220,
+            "id": "459b41b1-b076-4eb9-944b-5fee07452cf5",
+            "name": "Sanzhar",
+            "sessions": 21,
+            "matches": 222,
             "win_rate": 40
           }
         ]
@@ -10924,7 +10998,8 @@
         true,
         false,
         true,
-        true
+        true,
+        false
       ],
       "first": "2026-01-17",
       "last": "2026-12-12",
@@ -11059,19 +11134,19 @@
       "peak_month_matches": 63,
       "participation": {
         "active_players": 64,
-        "rank": 10,
+        "rank": 11,
         "tied": false,
-        "top_percent": 15.62,
+        "top_percent": 17.19,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "4b228d3e-f4fe-4c0a-8a7e-9147d8fe2193",
-            "name": "Tairali",
-            "sessions": 22,
-            "matches": 220,
-            "win_rate": 40
+            "id": "f73ef6b2-bd5b-41ba-bf68-228399fb5ec7",
+            "name": "Aidar Sattarov",
+            "sessions": 20,
+            "matches": 215,
+            "win_rate": 38
           }
         ]
       }
@@ -11119,6 +11194,7 @@
         false,
         false,
         true,
+        false,
         false,
         false
       ],
@@ -11173,14 +11249,14 @@
         "rate": 40,
         "people": [
           {
-            "name": "Damir",
+            "name": "Alisher Saduakas",
             "matches": 10,
             "wins": 4
           },
           {
-            "name": "Nurgisa",
-            "matches": 5,
-            "wins": 2
+            "name": "Damir",
+            "matches": 10,
+            "wins": 4
           },
           {
             "name": "Zakirbek",
@@ -11188,9 +11264,9 @@
             "wins": 2
           },
           {
-            "name": "Alisher Saduakas",
-            "matches": 10,
-            "wins": 4
+            "name": "Nurgisa",
+            "matches": 5,
+            "wins": 2
           },
           {
             "name": "Amirkhan",
@@ -11312,11 +11388,11 @@
     {
       "id": "4b228d3e-f4fe-4c0a-8a7e-9147d8fe2193",
       "name": "Tairali",
-      "sessions": 22,
-      "matches": 220,
-      "wins": 87,
-      "draws": 52,
-      "losses": 81,
+      "sessions": 23,
+      "matches": 233,
+      "wins": 94,
+      "draws": 53,
+      "losses": 86,
       "win_rate": 40,
       "attendance": [
         true,
@@ -11353,16 +11429,18 @@
         true,
         false,
         true,
+        true,
         true
       ],
       "first": "2026-01-10",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 6,
       "winning_streak": 9,
       "peak_months": [
         "May",
         "July",
-        "October"
+        "October",
+        "December"
       ],
       "peak_month_sessions": 3,
       "opponent": {
@@ -11381,17 +11459,17 @@
             "name": "Aidyn"
           }
         ],
-        "count": 94
+        "count": 102
       },
       "lucky": {
         "people": [
           {
             "id": "f8c40d67-dc29-44f6-bfaf-190b86231969",
             "name": "Aidyn",
-            "matches": 94
+            "matches": 102
           }
         ],
-        "count": 43
+        "count": 48
       },
       "best_rate_partner": {
         "rate": 52,
@@ -11403,7 +11481,7 @@
           }
         ]
       },
-      "teammates": 31,
+      "teammates": 32,
       "best_session": {
         "date": "2026-07-25",
         "matches": 14,
@@ -11482,26 +11560,26 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 2,
-          "matches": 16
+          "sessions": 3,
+          "matches": 29
         }
       ],
-      "peak_month_matches": 89,
+      "peak_month_matches": 118,
       "participation": {
         "active_players": 64,
-        "rank": 11,
+        "rank": 10,
         "tied": false,
-        "top_percent": 17.19,
+        "top_percent": 15.62,
         "show_story": true
       },
       "twin": {
         "people": [
           {
-            "id": "459b41b1-b076-4eb9-944b-5fee07452cf5",
-            "name": "Sanzhar",
-            "sessions": 21,
-            "matches": 222,
-            "win_rate": 40
+            "id": "53a7039f-6855-4ad4-a04e-05c93160088a",
+            "name": "Zakirbek",
+            "sessions": 23,
+            "matches": 252,
+            "win_rate": 41
           }
         ]
       }
@@ -11550,6 +11628,7 @@
         true,
         false,
         true,
+        false,
         false
       ],
       "first": "2026-03-28",
@@ -11745,6 +11824,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-03-21",
@@ -11826,12 +11906,12 @@
             "wins": 4
           },
           {
-            "name": "Bekatan",
+            "name": "Yerlen",
             "matches": 11,
             "wins": 4
           },
           {
-            "name": "Yerlen",
+            "name": "Bekatan",
             "matches": 11,
             "wins": 4
           }
@@ -11943,12 +12023,12 @@
     {
       "id": "026635da-6f9c-47c8-a2e9-6b74d2afa7ea",
       "name": "Yelnur",
-      "sessions": 4,
-      "matches": 41,
-      "wins": 9,
-      "draws": 16,
-      "losses": 16,
-      "win_rate": 22,
+      "sessions": 5,
+      "matches": 52,
+      "wins": 14,
+      "draws": 17,
+      "losses": 21,
+      "win_rate": 27,
       "attendance": [
         false,
         false,
@@ -11984,10 +12064,11 @@
         false,
         false,
         false,
-        false
+        false,
+        true
       ],
       "first": "2026-03-28",
-      "last": "2026-08-08",
+      "last": "2026-12-19",
       "attendance_streak": 1,
       "winning_streak": 2,
       "peak_months": [
@@ -12001,7 +12082,7 @@
             "name": "Aidyn"
           }
         ],
-        "count": 15
+        "count": 21
       },
       "friend": {
         "people": [
@@ -12015,36 +12096,36 @@
       "lucky": {
         "people": [
           {
-            "id": "c6dda3c2-4e26-45e1-aa13-d52239924af3",
-            "name": "Baurzhan",
-            "matches": 25
+            "id": "468bf7d8-b96e-4c76-bbc6-6d7176174470",
+            "name": "Adai",
+            "matches": 27
           }
         ],
-        "count": 6
+        "count": 10
       },
       "best_rate_partner": {
-        "rate": 40,
+        "rate": 50,
         "people": [
           {
-            "name": "Abylay",
-            "matches": 5,
-            "wins": 2
+            "name": "Zakirbek",
+            "matches": 6,
+            "wins": 3
           },
           {
-            "name": "Dosbol",
-            "matches": 5,
-            "wins": 2
+            "name": "Askar",
+            "matches": 6,
+            "wins": 3
           }
         ]
       },
-      "teammates": 17,
+      "teammates": 20,
       "best_session": {
-        "date": "2026-08-08",
+        "date": "2026-12-19",
         "matches": 11,
-        "wins": 3,
-        "draws": 3,
+        "wins": 5,
+        "draws": 1,
         "losses": 5,
-        "win_rate": 27
+        "win_rate": 45
       },
       "months": [
         {
@@ -12116,17 +12197,17 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 0,
-          "matches": 0
+          "sessions": 1,
+          "matches": 11
         }
       ],
       "peak_month_matches": 22,
       "participation": {
         "active_players": 64,
-        "rank": 35,
+        "rank": 30,
         "tied": false,
-        "top_percent": 54.69,
-        "show_story": false
+        "top_percent": 46.88,
+        "show_story": true
       },
       "twin": {
         "people": [
@@ -12143,11 +12224,11 @@
     {
       "id": "70ba6f39-b829-4b88-bf2e-3c55311c3f0b",
       "name": "Yerlen",
-      "sessions": 30,
-      "matches": 305,
-      "wins": 106,
-      "draws": 74,
-      "losses": 125,
+      "sessions": 31,
+      "matches": 317,
+      "wins": 111,
+      "draws": 75,
+      "losses": 131,
       "win_rate": 35,
       "attendance": [
         false,
@@ -12184,10 +12265,11 @@
         true,
         false,
         false,
-        false
+        false,
+        true
       ],
       "first": "2026-01-17",
-      "last": "2026-11-21",
+      "last": "2026-12-19",
       "attendance_streak": 29,
       "winning_streak": 3,
       "peak_months": [
@@ -12201,7 +12283,7 @@
             "name": "Aidyn"
           }
         ],
-        "count": 107
+        "count": 114
       },
       "friend": {
         "people": [
@@ -12311,16 +12393,16 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 0,
-          "matches": 0
+          "sessions": 1,
+          "matches": 12
         }
       ],
       "peak_month_matches": 62,
       "participation": {
         "active_players": 64,
-        "rank": 2,
-        "tied": true,
-        "top_percent": 3.12,
+        "rank": 3,
+        "tied": false,
+        "top_percent": 4.69,
         "show_story": true
       },
       "twin": {
@@ -12328,9 +12410,9 @@
           {
             "id": "9801734a-0ad2-4cfd-936e-0fa726d0d37e",
             "name": "Manas",
-            "sessions": 31,
-            "matches": 315,
-            "win_rate": 37
+            "sessions": 32,
+            "matches": 327,
+            "win_rate": 38
           }
         ]
       }
@@ -12352,6 +12434,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -12584,6 +12667,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-01-10",
@@ -12628,12 +12712,12 @@
         "rate": 57,
         "people": [
           {
-            "name": "Batyrbek",
+            "name": "Yerlen",
             "matches": 7,
             "wins": 4
           },
           {
-            "name": "Yerlen",
+            "name": "Batyrbek",
             "matches": 7,
             "wins": 4
           }
@@ -12726,7 +12810,7 @@
       "participation": {
         "active_players": 64,
         "rank": 24,
-        "tied": false,
+        "tied": true,
         "top_percent": 37.5,
         "show_story": true
       },
@@ -12779,6 +12863,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -12856,22 +12941,22 @@
         "rate": 54,
         "people": [
           {
-            "name": "Azamatbek",
-            "matches": 13,
-            "wins": 7
-          },
-          {
-            "name": "Yerzhan",
-            "matches": 13,
-            "wins": 7
-          },
-          {
             "name": "Zakirbek",
             "matches": 13,
             "wins": 7
           },
           {
             "name": "Jahongir",
+            "matches": 13,
+            "wins": 7
+          },
+          {
+            "name": "Azamatbek",
+            "matches": 13,
+            "wins": 7
+          },
+          {
+            "name": "Yerzhan",
             "matches": 13,
             "wins": 7
           }
@@ -12983,11 +13068,11 @@
     {
       "id": "53a7039f-6855-4ad4-a04e-05c93160088a",
       "name": "Zakirbek",
-      "sessions": 22,
-      "matches": 240,
-      "wins": 98,
-      "draws": 53,
-      "losses": 89,
+      "sessions": 23,
+      "matches": 252,
+      "wins": 104,
+      "draws": 54,
+      "losses": 94,
       "win_rate": 41,
       "attendance": [
         true,
@@ -13024,10 +13109,11 @@
         false,
         true,
         false,
+        true,
         true
       ],
       "first": "2026-01-10",
-      "last": "2026-12-12",
+      "last": "2026-12-19",
       "attendance_streak": 5,
       "winning_streak": 5,
       "peak_months": [
@@ -13041,13 +13127,17 @@
             "name": "Bekatan"
           }
         ],
-        "count": 79
+        "count": 84
       },
       "friend": {
         "people": [
           {
             "id": "9e277110-29b2-40d0-b1e8-eae593caeda2",
             "name": "Azamatbek"
+          },
+          {
+            "id": "6c8a8b8e-7474-44d8-8586-d42f012bc077",
+            "name": "Dosbol"
           }
         ],
         "count": 79
@@ -13082,7 +13172,7 @@
           }
         ]
       },
-      "teammates": 41,
+      "teammates": 42,
       "best_session": {
         "date": "2026-04-11",
         "matches": 12,
@@ -13161,8 +13251,8 @@
         {
           "month": 12,
           "label": "December",
-          "sessions": 1,
-          "matches": 11
+          "sessions": 2,
+          "matches": 23
         }
       ],
       "peak_month_matches": 65,
@@ -13178,8 +13268,8 @@
           {
             "id": "4b228d3e-f4fe-4c0a-8a7e-9147d8fe2193",
             "name": "Tairali",
-            "sessions": 22,
-            "matches": 220,
+            "sessions": 23,
+            "matches": 233,
             "win_rate": 40
           }
         ]
@@ -13225,6 +13315,7 @@
         false,
         false,
         true,
+        false,
         false,
         false,
         false,
@@ -13471,6 +13562,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-03-21",
@@ -13552,22 +13644,22 @@
         "rate": 45,
         "people": [
           {
-            "name": "Muhammadjon",
-            "matches": 11,
-            "wins": 5
-          },
-          {
-            "name": "Azizbek",
-            "matches": 11,
-            "wins": 5
-          },
-          {
             "name": "Sanzhar",
             "matches": 11,
             "wins": 5
           },
           {
             "name": "Zakirbek",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Muhammadjon",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Azizbek",
             "matches": 11,
             "wins": 5
           }
@@ -13720,6 +13812,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-05-16",
@@ -13825,11 +13918,6 @@
         "rate": 20,
         "people": [
           {
-            "name": "Temirlan D.",
-            "matches": 10,
-            "wins": 2
-          },
-          {
             "name": "Azat",
             "matches": 10,
             "wins": 2
@@ -13841,6 +13929,11 @@
           },
           {
             "name": "Bekatan",
+            "matches": 10,
+            "wins": 2
+          },
+          {
+            "name": "Temirlan D.",
             "matches": 10,
             "wins": 2
           }
@@ -13993,6 +14086,7 @@
         false,
         false,
         false,
+        false,
         false
       ],
       "first": "2026-10-17",
@@ -14062,22 +14156,22 @@
         "rate": 45,
         "people": [
           {
-            "name": "Azamatbek",
-            "matches": 11,
-            "wins": 5
-          },
-          {
             "name": "Yerzhan",
             "matches": 11,
             "wins": 5
           },
           {
-            "name": "Almas A.",
+            "name": "Aidyn",
             "matches": 11,
             "wins": 5
           },
           {
-            "name": "Aidyn",
+            "name": "Azamatbek",
+            "matches": 11,
+            "wins": 5
+          },
+          {
+            "name": "Almas A.",
             "matches": 11,
             "wins": 5
           }

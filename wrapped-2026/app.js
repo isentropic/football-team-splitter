@@ -11,7 +11,6 @@
   const allChapters = [...document.querySelectorAll('.chapter')];
   let chapters = allChapters.filter(chapter => chapter.id !== 'participation');
   const chapterNames = {intro:'Select player', club:'Club summary', trend:'Club attendance', participation:'Your participation', league:'March league', awards:'Ballon d’Or', film:'Recordings', personal:'Your results', attendance:'Your attendance', 'best-session':'Your best session', 'active-month':'Most active month', people:'Your connections', keepsake:'Save summary', plans:'Plans for 2027', outro:'Seoul Nomads'};
-  const requestedChapter = location.hash;
   const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   let data = null;
   let selected = null;
@@ -38,6 +37,7 @@
   const music = $('wrapped-music');
   let musicWanted = true;
   let resumeMusicWhenVisible = false;
+  // The audio asset is attenuated by 1/3 as iOS ignores element.volume.
   music.volume = 0.28;
   function updateMusicControl() {
     const playing = !music.paused && !music.ended && !music.error;
@@ -134,15 +134,14 @@
       $('player-results').appendChild(button);
     });
   }
-  function selectPlayer(id, persist = true) {
+  function selectPlayer(id) {
     selected = data?.players.find(p => p.id === id) || null;
     $('begin').disabled = !selected;
     $('begin').textContent = 'View my summary';
     $('player-search').value = selected?.name || '';
     searchOpen = false;
     renderSearch(); renderPersonal();
-    if (persist && selected) {
-      try { localStorage.setItem('nomads-wrapped-2026', selected.id); } catch {}
+    if (selected) {
       const url = new URL(location.href); url.searchParams.set('player', selected.id);
       history.replaceState(null, '', url);
     }
@@ -250,7 +249,7 @@
     text('card-best-date', p?.best_session ? dateLabel(p.best_session.date,true) : '—');
     text('card-best-detail', p?.best_session ? `${p.best_session.wins} wins from ${p.best_session.matches} matches` : '');
     text('card-percent', p?.participation?.show_story ? `Top ${Math.round(p.participation.top_percent)}%` : '');
-    $('card-percent').hidden = !p?.participation?.show_story;
+    $('card-standing').hidden = !p?.participation?.show_story;
     text('card-streak', p ? attendanceRun(p) : '');
     text('participation-percent', p?.participation ? percent(Math.round(p.participation.top_percent)) : '—');
     text('participation-matches', p?.matches);
@@ -335,30 +334,40 @@
       ctx.drawImage(texture, (canvas.width - width) / 2, (canvas.height - height) / 2, width, height);
     }
     const veil = ctx.createLinearGradient(0,0,1080,0);veil.addColorStop(0,'rgba(19,20,18,.65)');veil.addColorStop(1,'rgba(19,20,18,.15)');ctx.fillStyle=veil;ctx.fillRect(0,0,1080,1920);
+    const football = new Image();
+    const footballLoaded = await new Promise(resolve => {
+      const timeout = setTimeout(() => resolve(false), 3000);
+      football.onload = () => { clearTimeout(timeout); resolve(true); };
+      football.onerror = () => { clearTimeout(timeout); resolve(false); };
+      football.src = '/wrapped-2026/assets/cover-football-halftone.png';
+    });
+    if (footballLoaded) ctx.drawImage(football,670,80,340,255);
     const fill=(label,x,y,font='28px "DM Sans",Arial',color='#f1efe8')=>{ctx.fillStyle=color;ctx.font=font;ctx.fillText(String(label),x,y);};
-    const rule=(y,x=70,width=580)=>{ctx.fillStyle='#484b42';ctx.fillRect(x,y,width,2);};
     const fitted=(label,x,y,maxWidth,size,color='#f1efe8')=>{while(size>18){ctx.font=`500 ${size}px "DM Sans",Arial`;if(ctx.measureText(label).width<=maxWidth)break;size-=2;}fill(label,x,y,`500 ${size}px "DM Sans",Arial`,color);};
     fill('Seoul Nomads',70,125,'500 76px "DM Sans",Arial');
     fill('Wrapped 2026',70,218,'500 82px "DM Sans",Arial');
-    fitted(p.name,70,345,940,74);rule(390,70,940);
+    fitted(p.name,70,345,940,74);
     const attendanceRate=data.club.sessions ? Math.round(100*p.sessions/data.club.sessions) : 0;
     [[p.sessions,'Sessions'],[p.matches,'Matches'],[percent(p.win_rate),'Win rate'],[p.teammates,'Teammates'],[percent(attendanceRate),'Club days attended'],[p.best_session?.wins ?? '—','Most wins in a day']].forEach(([value,label],index)=>{
       const x=70+index%2*310,y=535+Math.floor(index/2)*175;
       fill(value,x,y,'500 88px "DM Sans",Arial');fill(label,x,y+45,'25px "DM Sans",Arial','#b9bcae');
     });
-    rule(965);
     [[p.wins,'W'],[p.draws,'D'],[p.losses,'L']].forEach(([value,label],index)=>{fill(value,70+index*195,1040,'500 45px "DM Sans",Arial');fill(label,165+index*195,1038,'26px "DM Sans",Arial','#b9bcae');});
     let barX=70;
     [[p.wins,'#f1efe8'],[p.draws,'#8d9382'],[p.losses,'#42483d']].forEach(([value,color])=>{const width=p.matches ? 580*value/p.matches : 0;ctx.fillStyle=color;ctx.fillRect(barX,1080,width,13);barX+=width;});
-    fill('MOST ACTIVE MONTH',70,1200,'23px "DM Sans",Arial','#b9bcae');
-    fitted(peakLabel(p),70,1270,580,52);
-    fill(`${sessionCount(p.peak_month_sessions)}${p.peak_months.length>1?' each':''} · ${p.peak_month_matches} matches`,70,1320,'26px "DM Sans",Arial','#b9bcae');
-    rule(1370);
-    fill('BEST SESSION',70,1450,'23px "DM Sans",Arial','#b9bcae');
-    fill(p.best_session ? dateLabel(p.best_session.date) : '—',70,1520,'500 52px "DM Sans",Arial');
-    fill(p.best_session ? `${p.best_session.wins} wins from ${p.best_session.matches} matches` : '',70,1570,'26px "DM Sans",Arial','#b9bcae');
-    if(p.participation?.show_story){fill(`Top ${Math.round(p.participation.top_percent)}%`,70,1710,'500 64px "DM Sans",Arial');fill('by matches played',70,1755,'26px "DM Sans",Arial','#b9bcae');}
-    fill(attendanceRun(p),70,1850,'28px "DM Sans",Arial','#b9bcae');
+    fill('MOST ACTIVE MONTH',70,1170,'23px "DM Sans",Arial','#b9bcae');
+    fitted(peakLabel(p),70,1235,580,52);
+    fill(`${sessionCount(p.peak_month_sessions)}${p.peak_months.length>1?' each':''} · ${p.peak_month_matches} matches`,70,1280,'26px "DM Sans",Arial','#b9bcae');
+    fill('BEST SESSION',70,1380,'23px "DM Sans",Arial','#b9bcae');
+    fill(p.best_session ? dateLabel(p.best_session.date) : '—',70,1445,'500 52px "DM Sans",Arial');
+    fill(p.best_session ? `${p.best_session.wins} wins from ${p.best_session.matches} matches` : '',70,1490,'26px "DM Sans",Arial','#b9bcae');
+    fill('ATTENDANCE STREAK',70,1590,'23px "DM Sans",Arial','#b9bcae');
+    fitted(attendanceRun(p),70,1650,580,40);
+    if(p.participation?.show_story){
+      fill(`Top ${Math.round(p.participation.top_percent)}%`,70,1780,'500 64px "DM Sans",Arial');
+      fill('Among club members',70,1825,'26px "DM Sans",Arial','#b9bcae');
+      fill('by participation',70,1862,'26px "DM Sans",Arial','#b9bcae');
+    }
     ctx.fillStyle='#484b42';ctx.fillRect(705,440,2,1365);
     fill('SATURDAYS',750,470,'23px "DM Sans",Arial','#b9bcae');
     calendarCells(p).forEach((cell,index)=>{
@@ -388,11 +397,7 @@
       const response=await fetch('/wrapped-2026/data.json');if(!response.ok)throw new Error('No snapshot');data=await response.json();
       if(!data.ready)throw new Error('Data not ready');
       renderClub();renderSearch();
-      let saved=new URL(location.href).searchParams.get('player');
-      if(!saved)try{saved=localStorage.getItem('nomads-wrapped-2026');}catch{}
-      if(saved)selectPlayer(saved,false);else renderPersonal();
-      const requestedIndex = chapters.findIndex(chapter => '#' + chapter.id === requestedChapter);
-      go(requestedIndex >= 0 ? requestedIndex : 0, {updateURL:false, focus:false});
+      renderPersonal();
     }catch(error){text('data-status','The club records couldn’t load. Refresh to try again.');$('data-status').hidden = false;console.error('Wrapped data unavailable',error);renderAttendance();}
     await renderFilm();updateChapter();
     window.nomadsWrapped={get data(){return data;},get selected(){return selected;},selectPlayer,makeCard};
@@ -433,7 +438,23 @@
   }, {passive:true});
   document.querySelector('main').addEventListener('pointercancel', () => { swipeStart = null; }, {passive:true});
   rebuildNavigation();
-  const initial = chapters.findIndex(chapter => '#' + chapter.id === location.hash);
-  go(initial >= 0 ? initial : 0, {updateURL:false, focus:false});
+  function resetEntry() {
+    selected = null;
+    cardBlob = null;
+    searchOpen = false;
+    $('player-search').value = '';
+    $('begin').disabled = true;
+    try { localStorage.removeItem('nomads-wrapped-2026'); } catch {}
+    const url = new URL(location.href);
+    url.searchParams.delete('player');
+    url.hash = 'intro';
+    history.replaceState(null, '', url);
+    renderSearch();
+    if (data) renderPersonal();
+    go(0, {updateURL:false, focus:false});
+  }
+  resetEntry();
+  // Also clear browser-restored form state when returning from the back/forward cache.
+  window.addEventListener('pageshow', event => { if (event.persisted) resetEntry(); });
   init();
 })();
